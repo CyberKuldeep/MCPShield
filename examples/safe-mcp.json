@@ -1,0 +1,1 @@
+{"mcpServers":{"files":{"args":["@modelcontextprotocol/server-filesystem@2025.3.28","/home/user/projects/myapp"],"command":"npx","env":{"GITHUB_TOKEN":"${GITHUB_TOKEN}"}},"remote-tools":{"headers":{"Authorization":"Bearer ${MCP_AUTH_TOKEN}"},"url":"https://tools.example.com/mcp"}}}

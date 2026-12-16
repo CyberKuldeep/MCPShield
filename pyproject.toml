@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcpshield"
+version = "0.1.0"
+description = "Static security scanner for MCP server configurations: plaintext secrets, tool-poisoning phrases, unpinned/typosquat packages, rug-pull lockfile diff."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Kuldeep Pal / Veylance Security" }]
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+mcpshield = "mcpshield.cli:main"
+
+[tool.setuptools]
+packages = ["mcpshield"]
