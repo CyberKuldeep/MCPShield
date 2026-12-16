@@ -101,7 +101,4 @@ no network access and executes nothing from the config.
 
 ---
 
-Built by Veylance Security — Want a complete VAPT? Book a free 30-minute
-scoping call: contact@veylancesecurity.com
-
 MIT License — see [LICENSE](LICENSE).

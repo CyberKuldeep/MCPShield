@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Static security scanner for MCP server configurations: plaintext secrets, tool-poisoning phrases, unpinned/typosquat packages, rug-pull lockfile diff."
 readme = "README.md"
 license = { text = "MIT" }
-authors = [{ name = "Kuldeep Pal / Veylance Security" }]
+authors = [{ name = "Kuldeep Pal" }]
 requires-python = ">=3.11"
 dependencies = []
 
